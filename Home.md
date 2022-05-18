@@ -1,6 +1,8 @@
 # Welcome to the Group1-2022 wiki!
 
-## Team members:
+We are a group of EIT students developing an eCommerce website using Agile Methods for our course. 
+
+## Our team members are:
 * Cullen
 * Elton
 * Jayden
