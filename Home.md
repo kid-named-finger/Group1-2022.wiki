@@ -17,3 +17,8 @@ Can be found [here](https://github.com/Jayden-Pearce/Group1-2022/blob/main/Proje
 [Iteration 1](https://github.com/kid-named-finger/Group1-2022/blob/main/Project/Iteration%201%20-%20Progress%20Report.docx)<br>
 [Iteration 2](https://github.com/kid-named-finger/Group1-2022/blob/main/Project/Iteration%202%20-%20Progress%20Report.docx)<br>
 [Iteration 3](https://github.com/kid-named-finger/Group1-2022/blob/main/Project/Iteration%203%20-%20Progress%20Report.docx)
+
+# Meeting Reports
+[Iteration 1](https://github.com/kid-named-finger/Group1-2022/blob/main/Project/Group%20Meeting%20Report%20template.docx)<br>
+[Iteration 2](https://github.com/kid-named-finger/Group1-2022/blob/main/Project/Group%20meeting%20report%20iteration%202.docx)<br>
+Iteration 3 (NEEDS TO BE COMPLETED)
