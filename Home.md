@@ -15,3 +15,5 @@ Can be found [here](https://github.com/Jayden-Pearce/Group1-2022/blob/main/Proje
 
 # Progress Reports
 [Iteration 1](https://github.com/kid-named-finger/Group1-2022/blob/main/Project/Iteration%201%20-%20Progress%20Report.docx)
+[Iteration 2](https://github.com/kid-named-finger/Group1-2022/blob/main/Project/Iteration%202%20-%20Progress%20Report.docx)
+[Iteration 3](https://github.com/kid-named-finger/Group1-2022/blob/main/Project/Iteration%203%20-%20Progress%20Report.docx)
