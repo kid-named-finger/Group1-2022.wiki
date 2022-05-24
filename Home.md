@@ -12,3 +12,6 @@ Can be found [here](https://github.com/Jayden-Pearce/Group1-2022/blob/main/Proje
 
 # Risk Register 
 Can be found [here](https://github.com/Jayden-Pearce/Group1-2022/blob/main/Project/Risk%20Register.docx)
+
+# Progress Reports
+[Iteration 1](https://github.com/kid-named-finger/Group1-2022/blob/main/Project/Iteration%201%20-%20Progress%20Report.docx)
