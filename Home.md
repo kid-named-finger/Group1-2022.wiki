@@ -2,7 +2,7 @@
 
 We are a group of EIT students developing an eCommerce website using Agile Methods for our course. 
 
-## Our team members are:
+# Our team members are:
 * Cullen
 * Elton
 * Jayden
@@ -34,3 +34,5 @@ Iteration 3 (NEEDS TO BE COMPLETED)
 [Persona 2](https://github.com/kid-named-finger/Group1-2022/blob/main/Project/PERSONA%20TEMPLATE%20(1).docx)<br>
 [Persona 3](https://github.com/kid-named-finger/Group1-2022/blob/main/Project/PERSONA%20Quandale.docx)<br>
 
+# Website User Acceptance Testing 
+[Timups UAT spreadsheet](https://github.com/kid-named-finger/Group1-2022/blob/main/Project/Timups%20User%20Acceptance%20Tests.xlsx)<br>
